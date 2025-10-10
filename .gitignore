@@ -1,0 +1,88 @@
+# Unreal Engine Plugin .gitignore
+# Keeps plugin source and descriptor; ignores build and generated data
+
+############################
+# Core build artifacts
+############################
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/BuildRules/
+*.VC.db
+*.VC.opendb
+*.sln
+*.sdf
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.opensdf
+*.ipch
+.vscode/
+.idea/
+*.user
+*.userprefs
+*.opensdf
+*.sdf
+*.suo
+*.VC.db
+*.VC.opendb
+
+############################
+# Plugin-specific files
+############################
+# Ignore packaged/distributed builds
+Build/Win64/
+Build/Mac/
+Build/Linux/
+Build/Android/
+Build/IOS/
+
+# Auto-generated project files for examples/tests
+*_Example.uproject
+*_Test.uproject
+*.uproject.saved
+
+# Temporary backup files
+*.tmp
+*.bak
+*.log
+*.vsconfig
+*.pdb
+
+############################
+# Unreal metadata & cache
+############################
+# Auto-generated
+*.generated.h
+*.generated.cpp
+*.obj
+*.exe
+*.dll
+*.lib
+*.app
+*.dylib
+*.so
+
+############################
+# Unreal local developer settings
+############################
+Saved/
+Config/WindowsEditor/
+Config/MacEditor/
+Config/LinuxEditor/
+Config/Android/
+Config/IOS/
+
+############################
+# Optional: keep your plugin config
+############################
+!Config/Default*.ini
+
+############################
+# Plugin descriptor and source should stay
+############################
+!Source/**
+!Resources/**
+!*.uplugin
+!.gitignore
